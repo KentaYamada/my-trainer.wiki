@@ -12,3 +12,6 @@ https://buefy.org/
 
 ## Vuelidate
 https://vuelidate.js.org/
+
+## V-Calendar
+https://vcalendar.io/
